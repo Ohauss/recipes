@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="robots" content="index, follow">
+		<link rel="preload" href="./assets/fonts/Recoleta-SemiBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Nunito-SemiBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Nunito-ExtraBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<meta name="keywords" content="healthy recipes, recipe search, whole-food recipes, quick meals, recipe filter">
+		<meta name="description" content="Browse and filter eight quick, whole-food recipes by name, ingredient, prep time, or category. Find your next healthy meal in seconds.">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="Recipes — Healthy Recipe Finder">
+		<meta property="og:description" content="Browse and filter eight quick, whole-food recipes by name, ingredient, prep time, or category. Find your next healthy meal in seconds.">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="Recipes — Healthy Recipe Finder">
+		<meta name="twitter:description" content="Browse and filter eight quick, whole-food recipes by name, ingredient, prep time, or category. Find your next healthy meal in seconds.">
+		<title>Recipes — Healthy Recipe Finder</title>
+		<script type="module" crossorigin="" src="./js/recipes.min.js?v=1782055682659"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1782055682659">
+		<link rel="modulepreload" crossorigin="" href="./js/main.min.js?v=1782055682659">
+		<link rel="modulepreload" crossorigin="" href="./js/text.min.js?v=1782055682659">
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1782055682659">
+		<link rel="stylesheet" crossorigin="" href="./css/text.min.css?v=1782055682659">
+		<link rel="stylesheet" crossorigin="" href="./css/recipes.min.css?v=1782055682659">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__inner">
+					<a href="index.html" class="header__link-logo" aria-label="Go to homepage">
+						<img class="header__logo" src="./assets/img/logo.svg" width="260" height="40" alt="Website link logo that says Healthy Recipe Finder">
+					</a>
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu" aria-label="Open menu" aria-expanded="false">
+							<span></span>
+						</button>
+						<nav class="menu__body" aria-label="Main navigation">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="index.html" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="about.html" class="menu__link">About</a>
+								</li>
+								<li class="menu__item">
+									<a href="recipes.html" class="menu__link menu__link--active">Recipes</a>
+								</li>
+							</ul>
+							<a href="recipes.html" data-fls-button="" class="button menu__item-button">Browse recipes</a>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+					<ul data-fls-social="" class="social" aria-label="Social media">
+						<li class="social-item">
+							<a class="social-item__link social-item__link--instagram" aria-label="Instagram" href="#"></a>
+						</li>
+						<li class="social-item">
+							<a class="social-item__link social-item__link--bluesky" aria-label="Bluesky" href="#"></a>
+						</li>
+						<li class="social-item">
+							<a class="social-item__link social-item__link--tiktok" aria-label="TikTok" href="#"></a>
+						</li>
+					</ul>
+				</div>
+			</header>
+			<main class="page page--about">
+				<section class="recipes-hero" aria-labelledby="recipes-hero-title">
+					<div class="recipes-hero__container">
+						<h1 class="visually-hidden">Recipes</h1>
+						<div class="recipes-hero__head">
+							<h2 id="recipes-hero-title" data-fls-title="" class="recipes-hero__title">Explore our simple, healthy recipes</h2>
+							<p data-fls-text="" class="recipes-hero__text">
+								Discover eight quick, whole-food dishes that fit real-life schedules and
+        taste amazing. Use the search bar to find a recipe by name or
+        ingredient, or simply scroll the list and let something delicious catch
+        your eye.
+							</p>
+						</div>
+						<div class="recipes">
+							<div class="search">
+								<label for="recipes-search" class="visually-hidden">Search recipes by name or ingredient</label>
+								<input type="text" id="recipes-search" data-search="" placeholder="Search by name or ingredient…">
+							</div>
+							<form class="select-field" aria-label="Recipe filters">
+								<label for="filter-prep-time" class="visually-hidden">Max preparation time</label>
+								<select id="filter-prep-time" data-fls-select="" data-filter="prepTime" data-filter-type="max">
+									<option value="">Max Prep Time</option>
+									<option value="5">5 minutes</option>
+									<option value="10">10 minutes</option>
+									<option value="15">15 minutes</option>
+									<option value="20">20 minutes</option>
+									<option value="30">30 minutes</option>
+									<option value="45">45 minutes</option>
+								</select>
+								<label for="filter-cook-time" class="visually-hidden">Max cook time</label>
+								<select id="filter-cook-time" data-fls-select="" data-filter="cookTime" data-filter-type="max">
+									<option value="">Max Cook Time</option>
+									<option value="0">0 minutes</option>
+									<option value="5">5 minutes</option>
+									<option value="10">10 minutes</option>
+									<option value="15">15 minutes</option>
+									<option value="20">20 minutes</option>
+									<option value="30">30 minutes</option>
+									<option value="45">45 minutes</option>
+									<option value="60">1 hour</option>
+									<option value="90">1.5 hours</option>
+									<option value="120">2 hours</option>
+								</select>
+								<div class="filter-categories">
+									<div data-fls-spollers="" class="spollers">
+										<details class="spollers__item">
+											<summary class="spollers__title">Category</summary>
+											<div class="spollers__body">
+												<ul class="catalog-filter__items">
+													<li class="catalog-filter__item">
+														<label data-fls-checkbox="" class="checkbox">
+															<input type="checkbox" class="checkbox__input" data-filter="category" value="Vegan" name="category[]">
+															<span class="checkbox__text">Vegan</span>
+														</label>
+													</li>
+													<li class="catalog-filter__item">
+														<label data-fls-checkbox="" class="checkbox">
+															<input type="checkbox" class="checkbox__input" data-filter="category" value="Vegetarian" name="category[]">
+															<span class="checkbox__text">Vegetarian</span>
+														</label>
+													</li>
+													<li class="catalog-filter__item">
+														<label data-fls-checkbox="" class="checkbox">
+															<input type="checkbox" class="checkbox__input" data-filter="category" value="Pescatarian" name="category[]">
+															<span class="checkbox__text">Pescatarian</span>
+														</label>
+													</li>
+													<li class="catalog-filter__item">
+														<label data-fls-checkbox="" class="checkbox">
+															<input type="checkbox" class="checkbox__input" data-filter="category" value="Soup" name="category[]">
+															<span class="checkbox__text">Soup</span>
+														</label>
+													</li>
+													<li class="catalog-filter__item">
+														<label data-fls-checkbox="" class="checkbox">
+															<input type="checkbox" class="checkbox__input" data-filter="category" value="Main Course" name="category[]">
+															<span class="checkbox__text">Main Course</span>
+														</label>
+													</li>
+													<li class="catalog-filter__item">
+														<label data-fls-checkbox="" class="checkbox">
+															<input type="checkbox" class="checkbox__input" data-filter="category" value="Dessert" name="category[]">
+															<span class="checkbox__text">Dessert</span>
+														</label>
+													</li>
+												</ul>
+											</div>
+										</details>
+									</div>
+								</div>
+								<button type="button" class="button-clear" data-filter-clear="">Clear</button>
+							</form>
+						</div>
+						<div data-fls-article="" class="recipes__grid" id="recipes-grid" aria-live="polite"></div>
+						<div data-fls-pagination="" class="pagination" id="recipes-pagination" aria-label="Recipes pagination"></div>
+						<div data-fls-modal="" class="recipe-modal" id="recipe-modal">
+							<div class="recipe-modal__overlay" data-close=""></div>
+							<div class="recipe-modal__content">
+								<button class="recipe-modal__close" data-close="">&times;</button>
+								<div id="recipe-modal-body"></div>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<p class="footer__text">Made with ❤️ and 🥑</p>
+					<ul data-fls-social="" class="social" aria-label="Social media">
+						<li class="social-item">
+							<a class="social-item__link social-item__link--instagram" aria-label="Instagram" href="#"></a>
+						</li>
+						<li class="social-item">
+							<a class="social-item__link social-item__link--bluesky" aria-label="Bluesky" href="#"></a>
+						</li>
+						<li class="social-item">
+							<a class="social-item__link social-item__link--tiktok" aria-label="TikTok" href="#"></a>
+						</li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

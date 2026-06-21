@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="robots" content="index, follow">
+		<link rel="preload" href="./assets/fonts/Recoleta-SemiBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Nunito-SemiBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Nunito-ExtraBold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Nunito-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<meta name="keywords" content="healthy recipes, whole food recipes, quick healthy meals, easy recipes">
+		<meta name="description" content="Discover eight quick, whole-food recipes you can cook tonight. No processed junk, no guesswork—just simple, healthy meals for real-life schedules.">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="Healthy Recipe Finder — Quick, Whole-Food Recipes">
+		<meta property="og:description" content="Discover eight quick, whole-food recipes you can cook tonight. No processed junk, no guesswork—just simple, healthy meals for real-life schedules.">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="Healthy Recipe Finder — Quick, Whole-Food Recipes">
+		<meta name="twitter:description" content="Discover eight quick, whole-food recipes you can cook tonight. No processed junk, no guesswork—just simple, healthy meals for real-life schedules.">
+		<title>Healthy Recipe Finder — Quick, Whole-Food Recipes</title>
+		<script type="module" crossorigin="" src="./js/common.min.js?v=1782055682660"></script>
+		<script type="module" crossorigin="" src="./js/main.min.js?v=1782055682660"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1782055682660">
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1782055682660">
+		<link rel="stylesheet" crossorigin="" href="./css/ready.min.css?v=1782055682660">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__inner">
+					<img class="header__logo" src="./assets/img/logo.svg" width="260" height="40" alt="Website link logo that says Healthy Recipe Finder">
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu" aria-label="Open menu" aria-expanded="false">
+							<span></span>
+						</button>
+						<nav class="menu__body" aria-label="Main navigation">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="index.html" class="menu__link menu__link--active">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="about.html" class="menu__link">About</a>
+								</li>
+								<li class="menu__item">
+									<a href="recipes.html" class="menu__link">Recipes</a>
+								</li>
+							</ul>
+							<a href="recipes.html" data-fls-button="" class="button menu__item-button">Browse recipes</a>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+					<ul data-fls-social="" class="social" aria-label="Social media">
+						<li class="social-item">
+							<a class="social-item__link social-item__link--instagram" aria-label="Instagram" href="#"></a>
+						</li>
+						<li class="social-item">
+							<a class="social-item__link social-item__link--bluesky" aria-label="Bluesky" href="#"></a>
+						</li>
+						<li class="social-item">
+							<a class="social-item__link social-item__link--tiktok" aria-label="TikTok" href="#"></a>
+						</li>
+					</ul>
+				</div>
+			</header>
+			<main class="page page--home">
+				<link rel="preload" as="image" href="./assets/img/image-home-hero-large.webp" fetchpriority="high">
+				<section class="hero" aria-labelledby="hero-title">
+					<div class="hero__container">
+						<div class="hero__inner">
+							<div class="hero__content">
+								<h1 class="hero__title" id="hero-title">
+									<span>Healthy</span>
+									meals, zero fuss
+								</h1>
+								<p class="hero__descr">
+									Discover wholesome recipes made with real ingredients—balanced
+          flavors, no processed junk, no guesswork.
+								</p>
+								<a data-fls-button="" href="recipes.html" class="button hero__btn">Start exploring</a>
+							</div>
+							<div class="hero__image">
+								<picture>
+									<source media="(max-width: 360px)" srcset="./assets/img/image-home-hero-large-360.webp" type="image/webp">
+									<source media="(max-width: 500px)" srcset="./assets/img/image-home-hero-large-500.webp" type="image/webp">
+									<source media="(max-width: 600px)" srcset="./assets/img/image-home-hero-large-600.webp" type="image/webp">
+									<source media="(max-width: 700px)" srcset="./assets/img/image-home-hero-large-700.webp" type="image/webp">
+									<source media="(max-width: 800px)" srcset="./assets/img/image-home-hero-large-800.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/image-home-hero-large-1200.webp" type="image/webp">
+									<img class="hero__pic" width="1192" height="530" decoding="async" fetchpriority="high" alt="Bowl of fresh, healthy salad with colorful vegetables" src="./assets/img/image-home-hero-large.webp">
+								</picture>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="features" aria-labelledby="features-title">
+					<div class="features__container">
+						<h2 id="features-title" class="features__title">What you'll get</h2>
+						<ul class="features__list">
+							<li class="features__item">
+								<h3 class="features__subtitle">Whole-food recipes</h3>
+								<p class="features__text">Each dish uses everyday, unprocessed ingredients.</p>
+							</li>
+							<li class="features__item">
+								<h3 class="features__subtitle">Minimum fuss</h3>
+								<p class="features__text">All recipes are designed to make eating healthy quick and easy.</p>
+							</li>
+							<li class="features__item">
+								<h3 class="features__subtitle">Search in seconds</h3>
+								<p class="features__text">Filter by name or ingredient and jump straight to the recipe you need.</p>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<section class="real" aria-labelledby="real-title">
+					<div class="real__container">
+						<div class="real__description">
+							<h2 class="real__title" id="real-title">Built for real life</h2>
+							<p class="real__text">
+								Cooking shouldn't be complicated. These recipes come in under
+								<span>30 minutes</span>
+								of active time, fit busy schedules, and taste
+        good enough to repeat.
+							</p>
+							<p class="real__text">
+								Whether you're new to the kitchen or just need fresh ideas, we've got
+        you covered.
+							</p>
+						</div>
+						<figure class="real__media">
+							<picture>
+								<source srcset="./assets/img/image-home-real-life-large.webp" type="image/webp">
+								<img class="real__image" src="assets/img/image-home-real-life-large.jpg" width="635" height="450" loading="lazy" decoding="async" alt="Hands cutting vegetables with a knife">
+							</picture>
+						</figure>
+					</div>
+				</section>
+				<section class="ready" aria-labelledby="ready-title">
+					<div class="ready__container">
+						<img class="ready__decor ready__decor--left" src="./assets/img/pattern-fork.svg" alt="" aria-hidden="true" width="64" height="64">
+						<img class="ready__decor ready__decor--right" src="./assets/img/pattern-knife.svg" alt="" aria-hidden="true" width="64" height="64">
+						<div class="ready__content">
+							<h2 class="ready__title" id="ready-title">Ready to cook smarter?</h2>
+							<p class="ready__text">Hit the button, pick a recipe, and get dinner on the table—fast.</p>
+						</div>
+						<a data-fls-button="" class="button ready__btn" href="./recipes.html#all-recipes">Browse recipes</a>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<p class="footer__text">Made with ❤️ and 🥑</p>
+					<ul data-fls-social="" class="social" aria-label="Social media">
+						<li class="social-item">
+							<a class="social-item__link social-item__link--instagram" aria-label="Instagram" href="#"></a>
+						</li>
+						<li class="social-item">
+							<a class="social-item__link social-item__link--bluesky" aria-label="Bluesky" href="#"></a>
+						</li>
+						<li class="social-item">
+							<a class="social-item__link social-item__link--tiktok" aria-label="TikTok" href="#"></a>
+						</li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
